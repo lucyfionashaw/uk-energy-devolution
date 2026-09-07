@@ -20,7 +20,7 @@ Each row also gets:
 """
 import csv, datetime, pathlib
 
-RAW = pathlib.Path(__file__).resolve().parent.parent / "data" / "raw" / "REPD_publication_Q1_2026.csv"
+RAW = pathlib.Path(__file__).resolve().parent.parent / "data" / "raw" / "REPD_publication_Q2_2026.csv"
 REF, NEW, OLD = "Ref ID", "Are they re-applying (New REPD Ref)", "Are they re-applying (Old REPD Ref) "
 SUB = "Planning Application Submitted"
 

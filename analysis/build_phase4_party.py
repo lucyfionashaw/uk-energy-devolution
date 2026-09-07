@@ -24,7 +24,7 @@ Reports, by the party in control at the decision date:
     (numerator credited at the permit date; denominator = land-years that party actually
     governed, using ONS Standard Area Measurement lower-tier (LAD) land areas).
 
-Inputs  (data/raw):  REPD_publication_Q1_2026.csv, history1973-2015.csv,
+Inputs  (data/raw):  REPD_publication_Q2_2026.csv, history1973-2015.csv,
                      history2016-26.csv, SAM_LAD_DEC_2018_UK.csv
 Output  (data/processed/phase4_party.json)  ->  wired into data.js as window.PHASE4_PARTY
 

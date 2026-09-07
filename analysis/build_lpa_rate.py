@@ -19,7 +19,7 @@ import json, pathlib
 import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "REPD_publication_Q1_2026.csv"
+RAW = ROOT / "data" / "raw" / "REPD_publication_Q2_2026.csv"
 OUT = ROOT / "data" / "processed" / "lpa_rate.json"
 
 NATIONAL = [

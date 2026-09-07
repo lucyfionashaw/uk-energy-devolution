@@ -14,7 +14,7 @@ import csv, json, pathlib, sys
 from pyproj import Transformer
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "REPD_publication_Q1_2026.csv"
+RAW = ROOT / "data" / "raw" / "REPD_publication_Q2_2026.csv"
 PROC = ROOT / "data" / "processed"
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))

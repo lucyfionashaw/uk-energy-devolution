@@ -1,54 +1,54 @@
 {
  "categories": {
   "private": {
-   "n": 12549,
-   "mw": 355398,
-   "granted": 9036,
-   "grantedMW": 227708,
-   "op": 2985,
-   "opMW": 57333,
+   "n": 12840,
+   "mw": 378574,
+   "granted": 9387,
+   "grantedMW": 241743,
+   "op": 3015,
+   "opMW": 58842,
    "topTech": [
     [
      "Solar Photovoltaics",
-     6158
+     6345
     ],
     [
      "Wind Onshore",
-     2419
+     2438
     ],
     [
      "Battery",
-     2370
+     2438
     ]
    ],
    "topOperators": [
     [
      "Private Developer",
-     394
+     410
     ],
     [
      "AMP Clean Energy",
-     283
+     326
     ],
     [
      "Lightsource Renewable Energy",
      169
     ],
     [
+     "Solar Options for Schools Limited",
+     96
+    ],
+    [
+     "Sainsburys Supermarkets Limited",
+     91
+    ],
+    [
      "Scottish and Southern Energy (SSE)",
      83
     ],
     [
-     "Solar Options for Schools Limited",
-     81
-    ],
-    [
-     "Sainsburys Supermarkets Limited",
-     79
-    ],
-    [
      "Renewable Energy Systems (RES)",
-     75
+     73
     ],
     [
      "Anesco",
@@ -56,7 +56,7 @@
     ],
     [
      "Scottish Power Renewables",
-     58
+     59
     ],
     [
      "AMP Energy Services Limited",
@@ -65,24 +65,24 @@
    ]
   },
   "public-council": {
-   "n": 330,
-   "mw": 1482,
-   "granted": 275,
-   "grantedMW": 1161,
+   "n": 336,
+   "mw": 1459,
+   "granted": 282,
+   "grantedMW": 1163,
    "op": 48,
    "opMW": 185,
    "topTech": [
     [
      "Solar Photovoltaics",
-     283
+     287
     ],
     [
      "Battery",
      26
     ],
     [
-     "Anaerobic Digestion",
-     5
+     "Wind Onshore",
+     6
     ]
    ],
    "topOperators": [
@@ -107,6 +107,10 @@
      4
     ],
     [
+     "Exeter City Council",
+     4
+    ],
+    [
      "Wokingham Borough Council",
      4
     ],
@@ -121,24 +125,20 @@
     [
      "Surrey County Council",
      3
-    ],
-    [
-     "Fife Council",
-     3
     ]
    ]
   },
   "public-nhs": {
-   "n": 134,
-   "mw": 52,
-   "granted": 99,
-   "grantedMW": 41,
+   "n": 146,
+   "mw": 58,
+   "granted": 116,
+   "grantedMW": 47,
    "op": 8,
    "opMW": 11,
    "topTech": [
     [
      "Solar Photovoltaics",
-     122
+     133
     ],
     [
      "Battery",
@@ -167,6 +167,10 @@
      3
     ],
     [
+     "James Paget University Hospital Trust",
+     3
+    ],
+    [
      "The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Trust Foundation",
      3
     ],
@@ -185,18 +189,14 @@
     [
      "York Teaching Hospital Facilities Management Llp",
      2
-    ],
-    [
-     "Oxford University Hospitals NHS Foundation Trust",
-     2
     ]
    ]
   },
   "public-education": {
-   "n": 220,
+   "n": 221,
    "mw": 145,
-   "granted": 189,
-   "grantedMW": 119,
+   "granted": 199,
+   "grantedMW": 121,
    "op": 12,
    "opMW": 21,
    "topTech": [
@@ -210,7 +210,7 @@
     ],
     [
      "Wind Onshore",
-     7
+     8
     ]
    ],
    "topOperators": [
@@ -257,38 +257,38 @@
    ]
   },
   "public-other": {
-   "n": 95,
-   "mw": 109,
-   "granted": 77,
-   "grantedMW": 66,
+   "n": 104,
+   "mw": 117,
+   "granted": 81,
+   "grantedMW": 67,
    "op": 19,
    "opMW": 21,
    "topTech": [
     [
      "Solar Photovoltaics",
-     74
-    ],
-    [
-     "Anaerobic Digestion",
-     6
+     82
     ],
     [
      "Battery",
+     7
+    ],
+    [
+     "Anaerobic Digestion",
      6
     ]
    ],
    "topOperators": [
     [
      "Scottish Water",
-     30
+     35
     ],
     [
      "Scottish Water Horizons",
-     13
+     14
     ],
     [
      "Scottish Water National Operations Control Centre",
-     9
+     12
     ],
     [
      "Science and Technology Facilities Council",
@@ -321,16 +321,16 @@
    ]
   },
   "community": {
-   "n": 70,
-   "mw": 324,
-   "granted": 48,
-   "grantedMW": 154,
+   "n": 74,
+   "mw": 326,
+   "granted": 50,
+   "grantedMW": 156,
    "op": 19,
    "opMW": 91,
    "topTech": [
     [
      "Solar Photovoltaics",
-     46
+     50
     ],
     [
      "Wind Onshore",
@@ -385,16 +385,16 @@
    ]
   },
   "charity": {
-   "n": 30,
-   "mw": 28,
-   "granted": 21,
+   "n": 32,
+   "mw": 29,
+   "granted": 22,
    "grantedMW": 25,
    "op": 9,
    "opMW": 23,
    "topTech": [
     [
      "Solar Photovoltaics",
-     18
+     20
     ],
     [
      "Small Hydro",
@@ -412,7 +412,7 @@
     ],
     [
      "National Trust",
-     2
+     3
     ],
     [
      "The Salvation Army Trustee Company",
@@ -449,20 +449,20 @@
    ]
   },
   "unknown": {
-   "n": 73,
-   "mw": 775,
-   "granted": 48,
-   "grantedMW": 380,
+   "n": 78,
+   "mw": 776,
+   "granted": 51,
+   "grantedMW": 390,
    "op": 22,
    "opMW": 138,
    "topTech": [
     [
      "Wind Onshore",
-     27
+     29
     ],
     [
      "Solar Photovoltaics",
-     25
+     27
     ],
     [
      "Landfill Gas",
@@ -472,11 +472,7 @@
    "topOperators": [
     [
      "Unknown",
-     72
-    ],
-    [
-     "",
-     1
+     78
     ]
    ]
   }

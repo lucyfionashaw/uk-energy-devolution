@@ -8,14 +8,14 @@
  ],
  "nLPAs": 382,
  "median": 2.0,
- "mean": 4.75,
+ "mean": 4.76,
  "p90": 13.0,
  "max": 57,
  "pctZero": 28.0,
  "yrsPerAppMedian": 3.0,
  "medianDeduped": 2.0,
- "records": 1814,
- "recordsDeduped": 1638,
+ "records": 1820,
+ "recordsDeduped": 1643,
  "dist": [
   {
    "band": "0",
@@ -31,7 +31,7 @@
   },
   {
    "band": "3–5",
-   "lpas": 64
+   "lpas": 63
   },
   {
    "band": "6–10",
@@ -39,7 +39,7 @@
   },
   {
    "band": "11–20",
-   "lpas": 40
+   "lpas": 41
   },
   {
    "band": "21+",
@@ -50,36 +50,36 @@
   {
    "mw": 1,
    "median": 4.0,
-   "mean": 6.65,
+   "mean": 6.67,
    "pctZero": 17.3,
    "yrsPerAppMedian": 1.5
   },
   {
    "mw": 5,
    "median": 3.0,
-   "mean": 5.25,
+   "mean": 5.26,
    "pctZero": 25.4,
    "yrsPerAppMedian": 2.0
   },
   {
    "mw": 10,
    "median": 2.0,
-   "mean": 4.75,
+   "mean": 4.76,
    "pctZero": 28.0,
    "yrsPerAppMedian": 3.0
   },
   {
    "mw": 20,
    "median": 2.0,
-   "mean": 4.03,
+   "mean": 4.04,
    "pctZero": 30.6,
    "yrsPerAppMedian": 3.0
   },
   {
    "mw": 50,
    "median": 0.0,
-   "mean": 1.25,
-   "pctZero": 56.8,
+   "mean": 1.28,
+   "pctZero": 56.0,
    "yrsPerAppMedian": null
   }
  ],
@@ -131,14 +131,14 @@
    "median": 0.0,
    "mean": 0.69,
    "pctZero": 67.0,
-   "total": 264
+   "total": 263
   },
   {
    "year": 2022,
    "median": 0.0,
-   "mean": 0.8,
-   "pctZero": 64.9,
-   "total": 307
+   "mean": 0.81,
+   "pctZero": 64.7,
+   "total": 311
   },
   {
    "year": 2023,
@@ -152,14 +152,14 @@
    "median": 0.0,
    "mean": 0.94,
    "pctZero": 55.0,
-   "total": 358
+   "total": 359
   },
   {
    "year": 2025,
    "median": 0.0,
    "mean": 1.09,
-   "pctZero": 55.5,
-   "total": 417
+   "pctZero": 55.2,
+   "total": 419
   }
  ],
  "top": [
@@ -196,7 +196,7 @@
    "n": 24
   },
   {
-   "lpa": "Dorset",
+   "lpa": "Perth and Kinross",
    "n": 23
   },
   {

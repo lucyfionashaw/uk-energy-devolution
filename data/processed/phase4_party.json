@@ -1,292 +1,292 @@
 {
   "note": "Everything on the politics page from one join: council party in control ON THE DECISION DATE (decisions before the May take-office date fall under the pre-election administration). GB local route only. Land density: 2015-2025, lower-tier (LAD) geography, land-years split fractionally at election dates.",
   "landWindow": "2010-2025",
-  "matchedDecided": 9820,
-  "unmatchedDecided": 527,
+  "matchedDecided": 10232,
+  "unmatchedDecided": 561,
   "byParty": {
     "Con": {
-      "n": 3763,
-      "granted": 3370,
-      "refused": 393,
+      "n": 3863,
+      "granted": 3462,
+      "refused": 401,
       "approvalRate": 89.6,
-      "approvedMW": 47634,
+      "approvedMW": 50406,
       "medMonthsToDecision": 3.7,
-      "nTimed": 3758,
-      "landApprovedMW": 45873,
+      "nTimed": 3857,
+      "landApprovedMW": 46560,
       "avgLandKm2": 98580,
-      "mwPerKm2PerYr": 0.0291
+      "mwPerKm2PerYr": 0.0295
     },
     "Lab": {
-      "n": 2614,
-      "granted": 2400,
-      "refused": 214,
-      "approvalRate": 91.8,
-      "approvedMW": 30976,
-      "medMonthsToDecision": 2.5,
-      "nTimed": 2611,
-      "landApprovedMW": 29177,
+      "n": 2771,
+      "granted": 2550,
+      "refused": 221,
+      "approvalRate": 92.0,
+      "approvedMW": 32557,
+      "medMonthsToDecision": 2.4,
+      "nTimed": 2768,
+      "landApprovedMW": 28977,
       "avgLandKm2": 24432,
-      "mwPerKm2PerYr": 0.0746
+      "mwPerKm2PerYr": 0.0741
     },
     "LibDem": {
-      "n": 890,
-      "granted": 798,
-      "refused": 92,
+      "n": 959,
+      "granted": 860,
+      "refused": 99,
       "approvalRate": 89.7,
-      "approvedMW": 11190,
-      "medMonthsToDecision": 3.4,
-      "nTimed": 890,
-      "landApprovedMW": 10649,
+      "approvedMW": 12009,
+      "medMonthsToDecision": 3.1,
+      "nTimed": 958,
+      "landApprovedMW": 10655,
       "avgLandKm2": 12777,
       "mwPerKm2PerYr": 0.0521
     },
     "SNP": {
-      "n": 389,
-      "granted": 350,
-      "refused": 39,
-      "approvalRate": 90.0,
-      "approvedMW": 4320,
-      "medMonthsToDecision": 4.4,
-      "nTimed": 389,
-      "landApprovedMW": 4226,
+      "n": 402,
+      "granted": 358,
+      "refused": 44,
+      "approvalRate": 89.1,
+      "approvedMW": 4482,
+      "medMonthsToDecision": 4.5,
+      "nTimed": 402,
+      "landApprovedMW": 4318,
       "avgLandKm2": 14141,
-      "mwPerKm2PerYr": 0.0187
+      "mwPerKm2PerYr": 0.0191
     },
     "Plaid": {
-      "n": 47,
-      "granted": 41,
-      "refused": 6,
-      "approvalRate": 87.2,
-      "approvedMW": 897,
+      "n": 53,
+      "granted": 45,
+      "refused": 8,
+      "approvalRate": 84.9,
+      "approvedMW": 924,
       "medMonthsToDecision": 5.3,
-      "nTimed": 47,
-      "landApprovedMW": 793,
+      "nTimed": 53,
+      "landApprovedMW": 794,
       "avgLandKm2": 4419,
       "mwPerKm2PerYr": 0.0112
     },
     "Green": {
-      "n": 105,
-      "granted": 95,
-      "refused": 10,
-      "approvalRate": 90.5,
-      "approvedMW": 1882,
-      "medMonthsToDecision": 4.5,
-      "nTimed": 105,
-      "landApprovedMW": 1823,
+      "n": 118,
+      "granted": 106,
+      "refused": 12,
+      "approvalRate": 89.8,
+      "approvedMW": 1991,
+      "medMonthsToDecision": 4.4,
+      "nTimed": 118,
+      "landApprovedMW": 1859,
       "avgLandKm2": 869,
-      "mwPerKm2PerYr": 0.1312
+      "mwPerKm2PerYr": 0.1338
     },
     "Reform": {
-      "n": 35,
-      "granted": 31,
-      "refused": 4,
-      "approvalRate": 88.6,
-      "approvedMW": 135,
-      "medMonthsToDecision": 2.5,
-      "nTimed": 35,
-      "landApprovedMW": 33,
+      "n": 57,
+      "granted": 50,
+      "refused": 7,
+      "approvalRate": 87.7,
+      "approvedMW": 614,
+      "medMonthsToDecision": 2.6,
+      "nTimed": 57,
+      "landApprovedMW": 283,
       "avgLandKm2": 196,
-      "mwPerKm2PerYr": 0.0104
+      "mwPerKm2PerYr": 0.0902
     },
     "Other/Ind": {
-      "n": 1977,
-      "granted": 1592,
-      "refused": 385,
-      "approvalRate": 80.5,
-      "approvedMW": 19361,
+      "n": 2009,
+      "granted": 1619,
+      "refused": 390,
+      "approvalRate": 80.6,
+      "approvedMW": 20350,
       "medMonthsToDecision": 8.8,
-      "nTimed": 1970,
-      "landApprovedMW": 13398,
+      "nTimed": 2002,
+      "landApprovedMW": 13428,
       "avgLandKm2": 73543,
       "mwPerKm2PerYr": 0.0114
     }
   },
   "byPartyOnshore": {
     "Con": {
-      "n": 320,
-      "granted": 195,
+      "n": 327,
+      "granted": 202,
       "refused": 125,
-      "approvalRate": 60.9,
-      "approvedMW": 2174
+      "approvalRate": 61.8,
+      "approvedMW": 1935
     },
     "Lab": {
-      "n": 242,
-      "granted": 157,
-      "refused": 85,
-      "approvalRate": 64.9,
-      "approvedMW": 1712
+      "n": 248,
+      "granted": 162,
+      "refused": 86,
+      "approvalRate": 65.3,
+      "approvedMW": 1781
     },
     "LibDem": {
-      "n": 54,
-      "granted": 31,
+      "n": 56,
+      "granted": 33,
       "refused": 23,
-      "approvalRate": 57.4,
-      "approvedMW": 237
+      "approvalRate": 58.9,
+      "approvedMW": 238
     },
     "SNP": {
-      "n": 60,
-      "granted": 36,
-      "refused": 24,
+      "n": 65,
+      "granted": 39,
+      "refused": 26,
       "approvalRate": 60.0,
-      "approvedMW": 615
+      "approvedMW": 683
     },
     "Plaid": {
-      "n": 5,
+      "n": 6,
       "granted": 4,
-      "refused": 1,
-      "approvalRate": 80.0,
+      "refused": 2,
+      "approvalRate": 66.7,
       "approvedMW": 5
     },
     "Other/Ind": {
-      "n": 909,
-      "granted": 628,
-      "refused": 281,
+      "n": 917,
+      "granted": 634,
+      "refused": 283,
       "approvalRate": 69.1,
-      "approvedMW": 7515
+      "approvedMW": 7517
     }
   },
   "byPartySolar": {
     "Con": {
-      "n": 2531,
-      "granted": 2333,
-      "refused": 198,
+      "n": 2596,
+      "granted": 2393,
+      "refused": 203,
       "approvalRate": 92.2,
-      "approvedMW": 18105
+      "approvedMW": 18682
     },
     "Lab": {
-      "n": 1625,
-      "granted": 1555,
-      "refused": 70,
-      "approvalRate": 95.7,
-      "approvedMW": 4122
+      "n": 1740,
+      "granted": 1668,
+      "refused": 72,
+      "approvalRate": 95.9,
+      "approvedMW": 4313
     },
     "LibDem": {
-      "n": 598,
-      "granted": 563,
-      "refused": 35,
-      "approvalRate": 94.1,
-      "approvedMW": 2894
+      "n": 651,
+      "granted": 612,
+      "refused": 39,
+      "approvalRate": 94.0,
+      "approvedMW": 3181
     },
     "SNP": {
-      "n": 194,
-      "granted": 189,
-      "refused": 5,
-      "approvalRate": 97.4,
-      "approvedMW": 874
+      "n": 199,
+      "granted": 192,
+      "refused": 7,
+      "approvalRate": 96.5,
+      "approvedMW": 867
     },
     "Plaid": {
-      "n": 22,
-      "granted": 20,
-      "refused": 2,
-      "approvalRate": 90.9,
-      "approvedMW": 72
+      "n": 24,
+      "granted": 21,
+      "refused": 3,
+      "approvalRate": 87.5,
+      "approvedMW": 73
     },
     "Green": {
-      "n": 68,
-      "granted": 61,
+      "n": 76,
+      "granted": 69,
       "refused": 7,
-      "approvalRate": 89.7,
-      "approvedMW": 521
+      "approvalRate": 90.8,
+      "approvedMW": 609
     },
     "Reform": {
-      "n": 23,
-      "granted": 21,
+      "n": 34,
+      "granted": 32,
       "refused": 2,
-      "approvalRate": 91.3,
-      "approvedMW": 29
+      "approvalRate": 94.1,
+      "approvedMW": 113
     },
     "Other/Ind": {
-      "n": 614,
-      "granted": 560,
-      "refused": 54,
+      "n": 627,
+      "granted": 572,
+      "refused": 55,
       "approvalRate": 91.2,
-      "approvedMW": 4139
+      "approvedMW": 4275
     }
   },
   "byPartyBattery": {
     "Con": {
-      "n": 565,
-      "granted": 526,
-      "refused": 39,
-      "approvalRate": 93.1,
-      "approvedMW": 21560
+      "n": 588,
+      "granted": 548,
+      "refused": 40,
+      "approvalRate": 93.2,
+      "approvedMW": 23862
     },
     "Lab": {
-      "n": 451,
-      "granted": 415,
-      "refused": 36,
-      "approvalRate": 92.0,
-      "approvedMW": 22818
+      "n": 487,
+      "granted": 446,
+      "refused": 41,
+      "approvalRate": 91.6,
+      "approvedMW": 24134
     },
     "LibDem": {
-      "n": 177,
-      "granted": 151,
-      "refused": 26,
-      "approvalRate": 85.3,
-      "approvedMW": 7782
+      "n": 191,
+      "granted": 162,
+      "refused": 29,
+      "approvalRate": 84.8,
+      "approvedMW": 8314
     },
     "SNP": {
-      "n": 104,
-      "granted": 95,
-      "refused": 9,
-      "approvalRate": 91.3,
-      "approvedMW": 2752
+      "n": 106,
+      "granted": 96,
+      "refused": 10,
+      "approvalRate": 90.6,
+      "approvedMW": 2852
     },
     "Plaid": {
-      "n": 15,
-      "granted": 14,
+      "n": 18,
+      "granted": 17,
       "refused": 1,
-      "approvalRate": 93.3,
-      "approvedMW": 818
+      "approvalRate": 94.4,
+      "approvedMW": 844
     },
     "Green": {
-      "n": 33,
-      "granted": 31,
-      "refused": 2,
-      "approvalRate": 93.9,
-      "approvedMW": 1361
+      "n": 38,
+      "granted": 34,
+      "refused": 4,
+      "approvalRate": 89.5,
+      "approvedMW": 1381
     },
     "Reform": {
-      "n": 12,
-      "granted": 10,
-      "refused": 2,
-      "approvalRate": 83.3,
-      "approvedMW": 106
+      "n": 22,
+      "granted": 18,
+      "refused": 4,
+      "approvalRate": 81.8,
+      "approvedMW": 501
     },
     "Other/Ind": {
-      "n": 147,
-      "granted": 132,
-      "refused": 15,
-      "approvalRate": 89.8,
-      "approvedMW": 4914
+      "n": 157,
+      "granted": 140,
+      "refused": 17,
+      "approvalRate": 89.2,
+      "approvedMW": 5757
     }
   },
   "align": {
     "aligned": {
-      "n": 4059,
-      "granted": 3655,
-      "refused": 404,
-      "approvalRate": 90.0
+      "n": 4222,
+      "granted": 3811,
+      "refused": 411,
+      "approvalRate": 90.3
     },
     "misaligned": {
-      "n": 2318,
-      "granted": 2115,
-      "refused": 203,
-      "approvalRate": 91.2
+      "n": 2412,
+      "granted": 2201,
+      "refused": 211,
+      "approvalRate": 91.3
     }
   },
   "alignOnshore": {
     "aligned": {
-      "n": 291,
-      "granted": 169,
-      "refused": 122,
-      "approvalRate": 58.1
+      "n": 297,
+      "granted": 174,
+      "refused": 123,
+      "approvalRate": 58.6
     },
     "misaligned": {
-      "n": 271,
-      "granted": 183,
+      "n": 278,
+      "granted": 190,
       "refused": 88,
-      "approvalRate": 67.5
+      "approvalRate": 68.3
     }
   },
   "nationalScotland": {

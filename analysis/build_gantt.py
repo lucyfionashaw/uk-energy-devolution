@@ -26,7 +26,7 @@ from statistics import median, mean
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
-CSVF = RAW / "REPD_publication_Q1_2026.csv"
+CSVF = RAW / "REPD_publication_Q2_2026.csv"
 OUT = ROOT / "data" / "processed" / "gantt_data.json"
 
 # Council control via the shared module (reads the `majority` column, not seat counts).
