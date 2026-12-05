@@ -9,28 +9,26 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
-
 <header class="hero">
   <div class="wrap">
-    <div class="kicker">UK Energy Planning</div>
     <h1>Who permits building energy in Britain?</h1>
-    <p class="lede">Every energy project begins with a planning application. This dashboard uses Renewable Energy Planning data to track what gets approved, then built, by whom and where, and how long this takes. The UK already devolves decision-making on energy to councils, with some constraints — this tracks how that decision-making happens already.</p>
-    <p class="byline">Source: Renewable Energy Planning Database (REPD), Q2 2026; UK council political control, 1973–2026, various sources.</p>
+    <p class="standfirst">This dashboard uses the Renewable Energy Planning Database to track what gets approved, then built, by whom and where, and how long it takes. The UK already devolves much energy decision-making to councils; this tracks how those decisions are made.</p>
+    <p class="byline">Data: Renewable Energy Planning Database (REPD), <span class="extract"></span>; UK council political control, 1973–2026.</p>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section>
+  <section class="first">
     <div class="stats" id="topstats"></div>
   </section>
 
   <section>
-    <div class="section-num">What happens to a planning application?</div>
-    <h2>Start to finish: from submission to commissioning and retirement</h2>
-    <p class="dek">Britain's renewable pipeline is <strong>398 GW</strong> of applications, or <strong>381 GW</strong> of distinct projects excluding resubmitted duplicates; about <strong>58 GW</strong> of this database is commissioned and generating today — some <strong>50 GW</strong> of it renewable generation — about <strong>77%</strong> of the UK's 65 GW of installed renewable capacity. Every project below is counted once, with its journey through planning tracked from left to right. The diagram is drawn to scale, and you can filter by technology or council party, or switch between capacity and project count.</p>
+    <h2>From application to operation</h2>
+    <p class="note" id="flowFacts"></p>
     <div class="card">
-      <h3>From application to the grid</h3>
+      <h3>Every project, from application to the grid</h3>
+      <p class="sub">Each project is counted once. Band width is proportional to capacity or project count.</p>
       <div class="toolbar">
         <div class="filters">
           <label class="fld">Technology
@@ -48,51 +46,31 @@
           <button data-unit="n">Applications</button>
         </div>
       </div>
-      <p class="sub" id="flowNote" style="margin:.3rem 0 0"></p>
-      <div class="chart-box" id="sankey" style="height:540px"></div>
-      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q2 2026). Distinct projects: 826 resubmitted duplicate applications (17 GW) are merged to their live record. "Withdrawn / abandoned" also absorbs a small residual of lapsed and unclassified records so the flows balance. Capacity is Installed Capacity (MWelec), shown as GW. The 77% coverage figure compares REPD's 50.4 GW of operational renewable generation (excluding storage) with the UK's 65.3 GW of installed renewable capacity at end-2025 (<a href="https://www.gov.uk/government/statistics/renewable-sources-of-energy-chapter-6-digest-of-united-kingdom-energy-statistics-dukes" target="_blank" rel="noopener">DUKES table 6.2</a>); the shortfall is mostly small-scale solar and other installations below REPD's ~150 kW threshold. Party (when filtering) is the control of the deciding council at the decision date, from <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a>; national-route and unmatched projects have no council party.</div>
+      <p class="sub" id="flowNote"></p>
+      <div class="chart-box" id="sankey" style="height:520px"></div>
+      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>). Distinct projects: <span id="nResub"></span> resubmitted duplicate applications (<span id="gwResub"></span> GW) are merged into their live record. "Withdrawn / abandoned" also absorbs a small residual of lapsed and unclassified records so the flows balance. Capacity is Installed Capacity (MWelec). The comparison with UK installed renewable capacity uses REPD operational capacity excluding storage (battery, pumped hydro, liquid and compressed air, flywheels) against 65.3 GW installed at end-2025 (<a href="https://www.gov.uk/government/statistics/renewable-sources-of-energy-chapter-6-digest-of-united-kingdom-energy-statistics-dukes" target="_blank" rel="noopener">DUKES table 6.2</a>); the shortfall is mostly small-scale solar and other installations below REPD's 150 kW threshold. Council party, when filtering, is the party controlling the deciding council at the decision date (<a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a>); national-route and unmatched projects have no council party.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">The geography</div>
-    <h2>Where Britain wants to build</h2>
-    <p class="dek">Every project in the database with a grid reference, mapped. Colour is the technology; the size of each dot is its capacity. Filter by technology or by stage, and zoom in to separate the clusters.</p>
+    <h2>Where projects are proposed</h2>
     <div class="card">
-      <h3>All proposed &amp; built energy projects</h3>
+      <h3>All proposed and built projects</h3>
+      <p class="sub">Colour is technology; dot size is capacity. Click the legends to filter.</p>
       <div class="legend" id="mapLegendTech"><span class="lbl">Technology</span></div>
       <div class="legend" id="mapLegendStage"><span class="lbl">Stage</span></div>
       <div class="map-box" id="map"></div>
-      <div class="source" id="mapSource">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q2 2026) — 13,790 projects with an Ordnance Survey grid reference, converted to latitude/longitude. Dot colour is technology, size is capacity, and dots rescale as you zoom. Click a dot for detail; click the legends to filter by technology or project stage.</div>
+      <div class="source" id="mapSource">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>). <span id="nMapPts"></span> projects with an Ordnance Survey grid reference, converted to latitude and longitude.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <h2>I'm interested in three questions</h2>
-    <div class="story-grid">
-      <a class="story-card" href="technology.html">
-        <div class="sc-num">01</div>
-        <h3>What are we building?</h3>
-        <p>The solar boom, the battery surge, and the collapse of English onshore wind after the 2015 de-facto ban — the shifting shape of what Britain proposes.</p>
-        <div class="go">Explore the technologies →</div>
-      </a>
-      <a class="story-card" href="speed.html">
-        <div class="sc-num">02</div>
-        <h3>How long does it take?</h3>
-        <p>How fast each stage runs, how the timeline stretches with project size, whether the controlling party makes a difference, and what's stuck in the queue.</p>
-        <div class="go">Explore the process →</div>
-      </a>
-      <a class="story-card" href="politics.html">
-        <div class="sc-num">03</div>
-        <h3>Does party politics matter?</h3>
-        <p>Approval rates by the party that controlled the council <em>when the decision was made</em> — and the one technology where who runs the town hall actually moves the needle.</p>
-        <div class="go">Explore party politics →</div>
-      </a>
-    </div>
+    <h2>In this dashboard</h2>
+    <ul class="toc">
+      <li><a href="technology.html">What is being built</a><span>Applications and capacity by technology, who applies, and approval rates.</span></li>
+      <li><a href="speed.html">How long it takes</a><span>Stage durations by technology and size, how often a council sees a major scheme, and the queue awaiting a decision.</span></li>
+      <li><a href="politics.html">Does party matter?</a><span>Outcomes by the party that controlled the council when the decision was made.</span></li>
+    </ul>
   </section>
 
 </main>
@@ -101,16 +79,17 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>About this dashboard</h4>
-        <p>A non-commercial data project on the politics of Britain's energy transition. The underlying analysis joins the Renewable Energy Planning Database to the political composition of every deciding local authority, and separates locally-decided projects from those consented through the devolved/national routes (Scotland's Section 36, Westminster's NSIP/DCO regime, the Planning Inspectorate and Secretary of State).</p>
-        <p>The register holds 14,657 applications; merging resubmitted duplicates leaves <strong>13,831 unique projects</strong> representing about <strong>381 GW</strong> of proposed capacity. Approval rates are calculated on decided projects only.</p>
+        <h4>About</h4>
+        <p>A non-commercial data project. The analysis joins the Renewable Energy Planning Database to the political control of each deciding local authority, and separates locally decided projects from those consented through the national routes (Scotland's Section 36, the NSIP/DCO regime, the Planning Inspectorate and Secretary of State).</p>
+        <p>The register holds <span id="nFiled"></span> applications; merging resubmitted duplicates leaves <span id="nUnique"></span> unique projects and <span id="gwUnique"></span> GW of proposed capacity. Approval rates are calculated on decided projects only.</p>
       </div>
       <div>
         <h4>Data sources</h4>
         <ul>
-          <li><a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (REPD), Q2 2026 — DESNZ</li>
+          <li><a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a>, <span class="extract"></span> — DESNZ</li>
           <li><a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> — council political control</li>
           <li><a href="https://geoportal.statistics.gov.uk/" target="_blank" rel="noopener">ONS Standard Area Measurements</a> — council land areas</li>
+          <li><a href="https://www.gov.uk/government/statistics/renewable-sources-of-energy-chapter-6-digest-of-united-kingdom-energy-statistics-dukes" target="_blank" rel="noopener">DUKES table 6.2</a> — UK installed renewable capacity</li>
         </ul>
       </div>
     </div>
@@ -135,9 +114,24 @@ const approvalPct = F.n.granted / (F.n.granted + F.n.refused) * 100;
 document.getElementById("topstats").innerHTML = [
   { num: fmt.n(uniqueN), lab: "unique projects (resubmissions merged)" },
   { num: fmt.gw(uniqueCap), suf: " GW", lab: "of capacity proposed" },
-  { num: fmt.pct(decidedPct), lab: "of projects have reached a decision (by number of projects; 71% of capacity)" },
-  { num: fmt.gw(F.mw.pending), suf: " GW", lab: "still waiting in the queue for a decision" },
+  { num: fmt.pct(decidedPct), lab: `of projects have reached a decision (${Math.round(F.mw.decided / uniqueCap * 100)}% of capacity)` },
+  { num: fmt.gw(F.mw.pending), suf: " GW", lab: "awaiting a decision" },
 ].map(s => `<div class="stat"><div class="num">${s.num}${s.suf ? `<small>${s.suf}</small>` : ""}</div><div class="lab">${s.lab}</div></div>`).join("");
+
+// ---------- figures quoted in the text, all read from the data ----------
+// UK installed renewable capacity at end-2025, DUKES table 6.2 (GW). Update with each DUKES edition.
+const DUKES_RENEWABLE_GW = 65.3;
+const g0 = mw => Math.round(mw / 1000).toLocaleString("en-GB");
+const setText = (id, t) => { const el = document.getElementById(id); if (el) el.textContent = t; };
+document.getElementById("flowFacts").innerHTML =
+  `The register holds <strong>${g0(F.mw.filed)} GW</strong> of applications, or <strong>${g0(F.mw.applied)} GW</strong> of distinct projects once resubmissions are merged. ` +
+  `<strong>${g0(F.mw.op)} GW</strong> is operational, of which ${fmt.gw(F.opGenMW)} GW is renewable generation: ` +
+  `<strong>${Math.round(F.opGenMW / 1000 / DUKES_RENEWABLE_GW * 100)}%</strong> of the UK's ${DUKES_RENEWABLE_GW} GW of installed renewable capacity.`;
+setText("nResub", fmt.n(F.n.resubmitted));
+setText("gwResub", g0(F.mw.resubmitted));
+setText("nFiled", fmt.n(F.n.filed));
+setText("nUnique", fmt.n(F.n.applied));
+setText("gwUnique", g0(F.mw.applied));
 
 // ---------- Sankey: toggleable MW / applications, drawn to scale ----------
 const sankeyLabel = {
@@ -147,9 +141,9 @@ const sankeyLabel = {
   UnderConstruction: "Under construction", Operational: "Operational", Decommissioned: "Decommissioned",
 };
 const sankeyColor = {
-  Applied: C.inkFaint, DecisionMade: "#6b8e7f", Approved: C.greenL, Building: C.green, Operational: C.greenD,
+  Applied: C.inkFaint, DecisionMade: "#8fb3b6", Approved: C.greenL, Building: C.green, Operational: C.greenD,
   Refused: C.refuse, Withdrawn: "#9b9b9b", Pending: C.gold,
-  Expired: "#b08968", Permitted: C.goldL, UnderConstruction: "#6fae8a", Decommissioned: "#7a7f87",
+  Expired: "#b08968", Permitted: C.goldL, UnderConstruction: "#3d8f95", Decommissioned: "#7a7f87",
 };
 // columns follow the same gates as the Gantt: submission → decision → approval → construction → commissioning
 const sankeyCol = {
@@ -414,6 +408,7 @@ const techName = Object.fromEntries(TECHS.map(t => [t.key, t.name]));
   fetch("data/processed/map_points.json")
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(({ points }) => {
+      setText("nMapPts", fmt.n(points.length));
       // build smaller dots first so big schemes draw on top
       markers = points.slice().sort((a, b) => a[4] - b[4]).map(p => {
         const [lat, lon, tech, status, mw, site, authority] = p;
@@ -422,7 +417,7 @@ const techName = Object.fromEntries(TECHS.map(t => [t.key, t.name]));
         const baseR = Math.max(1.8, Math.min(11, 1.8 + Math.sqrt(mw) / 3));
         const m = L.circleMarker([lat, lon], {
           renderer: canvas, radius: baseR,
-          color: "#fff", weight: 0.4, fillColor: techColour[key], fillOpacity: 0.72,
+          color: C.paper, weight: 0.4, fillColor: techColour[key], fillOpacity: 0.72,
         }).bindPopup(
           `<strong>${site || "Unnamed site"}</strong><br>` +
           `${techName[key]} · ${mw ? mw.toLocaleString("en-GB") + " MW" : "capacity n/a"}<br>` +

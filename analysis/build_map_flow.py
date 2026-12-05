@@ -14,8 +14,7 @@ import csv, json, pathlib, sys
 from pyproj import Transformer
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "REPD_publication_Q2_2026.csv"
-PROC = ROOT / "data" / "processed"
+PROC = ROOT / "data" / "processed"  # extract path lives only in repd_records now (was duplicated here)
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import repd_records as R
@@ -150,7 +149,16 @@ def pack(idx):
     q["decided"] = q["granted"] + q["refused"]
     return q
 
-flow_out = {"n": pack(0), "mw": pack(1)}
+# Operational GENERATION capacity (storage excluded), for the "share of UK installed
+# renewable capacity" comparison on the overview page. Storage technologies hold power
+# rather than generate it, so they are left out of the comparison with DUKES table 6.2.
+STORAGE = {"Battery", "Pumped Storage Hydroelectricity", "Liquid Air Energy Storage",
+           "Compressed Air Energy Storage", "Flywheels"}
+op_gen_mw = sum(num(r["Installed Capacity (MWelec)"]) or 0 for r in live
+                if oper(r) and (r["Technology Type"] or "").strip() not in STORAGE)
+
+flow_out = {"n": pack(0), "mw": pack(1), "opGenMW": round(op_gen_mw),
+            "extract": R.RAW.stem.replace("REPD_publication_", "").replace("_", " ")}
 (PROC / "flow_data.json").write_text(json.dumps(flow_out, separators=(",", ":")), encoding="utf-8")
 print("flow_data.json:")
 print("  projects:", flow_out["n"])

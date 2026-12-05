@@ -2,14 +2,16 @@
 (function () {
   const css = getComputedStyle(document.documentElement);
   const v = n => css.getPropertyValue(n).trim();
+  const SANS = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 
   window.C = {
-    ink: "#1a1a1a", inkSoft: "#4a4a4a", inkFaint: "#7c7c78",
-    line: "#e0ded6", grid: "rgba(0,0,0,.06)",
-    green: v("--green") || "#11623e", greenL: v("--green-l") || "#2e8b62",
-    greenD: v("--green-d") || "#0c4a2f",
-    gold: v("--gold") || "#c79a3a", goldL: v("--gold-l") || "#e3c878",
-    grant: "#2e8b62", refuse: "#c0392b", pending: "#c79a3a",
+    ink: "#33302e", inkSoft: "#5c5550", inkFaint: "#807973",
+    line: "#ccc1b7", grid: "rgba(51,48,46,.14)", paper: "#fff1e5",
+    // "green" names kept for the page scripts; values are the teal ramp set in styles.css
+    green: v("--green") || "#0d7680", greenL: v("--green-l") || "#5fa3a8",
+    greenD: v("--green-d") || "#074f55",
+    gold: v("--gold") || "#c98a2b", goldL: v("--gold-l") || "#e3bf86",
+    grant: "#0d7680", refuse: "#990f3d", pending: "#c98a2b",
     nation: { England: "#1d3557", Scotland: "#0f8b8d", Wales: "#c1121f", "Northern Ireland": "#6a4c93", NI: "#6a4c93" },
     party: {
       Con: "#0087dc", Lab: "#e4003b", LibDem: "#d06f00", "Lib Dem": "#d06f00",
@@ -17,7 +19,6 @@
       "Sinn Fein": "#326760", DUP: "#b81e26",
       "Other/Ind": "#9b9b9b", "Nationalist (pre-2007)": "#7a6f9b",
     },
-    // grey ramp for technologies (renewables get colour where it matters)
     tech: {
       "Solar Photovoltaics": "#dd9c1c", Solar: "#dd9c1c",
       "Wind Onshore": "#2e7fb8", OnshoreWind: "#2e7fb8",
@@ -33,37 +34,41 @@
     pct: x => (x == null ? "—" : Number(x).toFixed(1) + "%"),
   };
 
+  // Which REPD extract the data was built from (set by the build scripts), written
+  // into every <span class="extract"> so source lines never go stale.
+  const extract = (window.FLOW && window.FLOW.extract) || "";
+  document.querySelectorAll(".extract").forEach(e => { e.textContent = extract; });
+
   if (window.Chart) {
-    Chart.defaults.font.family = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
-    Chart.defaults.font.size = 16;
-    Chart.defaults.color = "#6e6c66";
+    Chart.defaults.font.family = SANS;
+    Chart.defaults.font.size = 12;
+    Chart.defaults.color = C.inkSoft;
     Chart.defaults.plugins.legend.labels.usePointStyle = true;
     Chart.defaults.plugins.legend.labels.boxWidth = 8;
     Chart.defaults.plugins.legend.labels.boxHeight = 8;
-    Chart.defaults.plugins.legend.labels.padding = 16;
+    Chart.defaults.plugins.legend.labels.padding = 14;
     Chart.defaults.plugins.legend.labels.color = C.inkSoft;
-    // newsroom tooltip: white card, hairline border, dark text
-    Chart.defaults.plugins.tooltip.backgroundColor = "rgba(255,255,255,.97)";
+    Chart.defaults.plugins.tooltip.backgroundColor = "#fffaf5";
     Chart.defaults.plugins.tooltip.titleColor = C.ink;
     Chart.defaults.plugins.tooltip.bodyColor = C.inkSoft;
-    Chart.defaults.plugins.tooltip.borderColor = "rgba(0,0,0,.12)";
+    Chart.defaults.plugins.tooltip.borderColor = C.ink;
     Chart.defaults.plugins.tooltip.borderWidth = 1;
-    Chart.defaults.plugins.tooltip.padding = { x: 13, y: 10 };
-    Chart.defaults.plugins.tooltip.cornerRadius = 8;
-    Chart.defaults.plugins.tooltip.titleFont = { weight: "700", size: 12.5 };
+    Chart.defaults.plugins.tooltip.padding = { x: 10, y: 8 };
+    Chart.defaults.plugins.tooltip.cornerRadius = 0;
+    Chart.defaults.plugins.tooltip.titleFont = { weight: "600", size: 12 };
     Chart.defaults.plugins.tooltip.bodyFont = { size: 12 };
-    Chart.defaults.plugins.tooltip.boxPadding = 5;
-    Chart.defaults.plugins.tooltip.caretSize = 5;
+    Chart.defaults.plugins.tooltip.boxPadding = 4;
+    Chart.defaults.plugins.tooltip.caretSize = 4;
     Chart.defaults.maintainAspectRatio = false;
-    Chart.defaults.animation.duration = 450;
+    Chart.defaults.animation.duration = 300;
   }
 
   // grid/axis styling shortcut
   window.axis = (opts = {}) => ({
-    grid: { color: "rgba(0,0,0,.055)", drawTicks: false },
+    grid: { color: C.grid, drawTicks: false },
     border: { display: false },
-    ticks: { padding: 8, font: { size: 16 }, ...(opts.ticks || {}) },
     ...opts,
-    ...(opts.title ? { title: { font: { size: 16, weight: "600" }, ...opts.title } } : {}),
+    ticks: { padding: 6, font: { size: 12 }, ...(opts.ticks || {}) },
+    ...(opts.title ? { title: { font: { size: 12 }, color: C.inkFaint, ...opts.title } } : {}),
   });
 })();

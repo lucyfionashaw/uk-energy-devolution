@@ -95,7 +95,7 @@ for col, w in widths.items():
 rm = wb.create_sheet("Readme")
 notes = [
     ("REPD enriched export", ""),
-    ("Source", "Renewable Energy Planning Database (REPD) Q1 2026, DESNZ."),
+    ("Source", f"Renewable Energy Planning Database (REPD), DESNZ — extract file {R.RAW.name}."),
     ("Rows", "Every application. 'Superseded duplicate? = Y' marks the 815 resubmitted rows that "
              "are replaced by a newer record (dropped from the site's charts)."),
     ("Council party (at decision)", "Party controlling the NAMED planning authority on the DECISION "
