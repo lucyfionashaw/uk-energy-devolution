@@ -18,7 +18,6 @@ import csv, json, pathlib
 from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "REPD_publication_Q2_2026.csv"
 OUT = ROOT / "data" / "processed" / "apps_tech.json"
 
 BUCKET = {

@@ -13,15 +13,12 @@ PROC = ROOT / "data" / "processed"
 
 # processed filename -> window global name
 MAP = {
-    "phase1_data.json":     "PHASE1",        # funnel, routes, durations, onshore-by-nation
-    "phase1b_data.json":    "PHASE1B",       # decision speed, pending bands
-    "phase2_data.json":     "PHASE2",        # council-party outcomes + Westminster alignment
-    "phase2c_data.json":    "PHASE2C",       # count vs capacity weighting, 50MW bunching
-    "phase2_refresh.json":  "PHASE2_REFRESH",# refreshed party data + capacity ladder + cap-wtd approval
-    "phase2b_data.json":    "PHASE2B",        # MP / constituency level
-    "phase3_land.json":     "PHASE3_LAND",    # capacity approved per km2 of land controlled, by party
-    "phase3b_land.json":    "PHASE3B_LAND",   # land-based, 2015-2026 window, per year
-    "phase4_party.json":    "PHASE4_PARTY",   # outcomes by party in control AT THE DECISION YEAR (+ time-to-decide)
+    "phase1_data.json":     "PHASE1",        # funnel, routes, durations, onshore-by-nation (technology page)
+    "phase1b_data.json":    "PHASE1B",       # decision speed, pending bands (speed page)
+    # PHASE2/2B/2C and PHASE3/3B land blocks were bundled but referenced by no page — the
+    # superseded party cut (control attributed to TODAY's party). Dropped from the payload.
+    # The politics page uses PHASE4_PARTY (control at the decision date) instead.
+    "phase4_party.json":    "PHASE4_PARTY",   # outcomes by party in control AT THE DECISION DATE (+ time-to-decide)
     "flow_data.json":       "FLOW",           # funnel / Sankey quantities in both units (projects + MW)
     "flow_cells.json":      "FLOWX",          # the same quantities split by technology x controlling party
     "gantt_data.json":      "GANTT",          # median stage durations by technology (Gantt timeline)

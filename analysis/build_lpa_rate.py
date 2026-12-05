@@ -19,7 +19,10 @@ import json, pathlib
 import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw" / "REPD_publication_Q2_2026.csv"
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import repd_records as _R
+RAW = _R.RAW   # the extract is chosen in repd_records.py only
 OUT = ROOT / "data" / "processed" / "lpa_rate.json"
 
 NATIONAL = [

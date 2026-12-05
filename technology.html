@@ -8,21 +8,18 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
 <header class="hero">
   <div class="wrap">
-    <div class="kicker">Section 04 · Technology</div>
     <h1>What Britain is trying to build</h1>
-    <p class="lede">What developers propose has shifted repeatedly over fifteen years: the solar surge, the arrival of grid-scale batteries, and the sharp decline of onshore wind in England after 2015.</p>
+    <p class="standfirst">Planning applications by technology since 2008, who applies, and how often each technology is approved.</p>
+    <p class="byline">Data: REPD, <span class="extract"></span>.</p>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section>
-    <div class="section-num">The shifting pipeline</div>
-    <h2>What the system is asked to process, year by year</h2>
-    <p class="dek">Two very different stories, depending on how you count. By <em>applications</em>, solar and batteries swamp everything — thousands of individually small schemes the planning system has to churn through. By <em>capacity</em>, a handful of giant offshore wind farms rival the entire solar fleet. Toggle between them: the gap is the workload problem in one picture.</p>
+  <section class="first">
+    <h2>Applications by technology</h2>
     <div class="card">
       <h3>New planning applications by technology</h3>
       <div class="toolbar">
@@ -33,18 +30,15 @@
         </div>
       </div>
       <div class="chart-box tall" id="appsTech"></div>
-      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), by year of application. Every technology included; smaller ones grouped as Hydro, Bioenergy and Other. Note: battery figures are <em>storage power</em> (MW), not generation — the UK has an unusually large battery pipeline (~138 GW of applications), so it dominates the capacity view even though a battery does not generate electricity like a wind or solar farm.</div>
+      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), by year of application. Every technology included; smaller ones grouped as Hydro, Bioenergy and Other. Battery figures are storage power (MW), not generation: batteries account for <span id="batGW"></span> GW of applications, so they dominate the capacity view.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">Who applies</div>
-    <h2>A privately-owned pipeline</h2>
-    <p class="dek">Classifying every applicant by name: the pipeline is overwhelmingly commercial. The public sector — councils, schools, the NHS — applies fairly often but almost entirely for rooftop-scale solar on its own buildings. Community-owned energy is barely visible: <strong>70 projects and 0.3 GW applied in 36 years</strong>, less than a thousandth of the pipeline's capacity.</p>
+    <h2>Who applies</h2>
+    <p class="note" id="ownNote"></p>
     <div class="card">
-      <h3>Who applies for renewable energy projects</h3>
+      <h3>Applicants for renewable energy projects, by type</h3>
       <div class="toolbar">
         <div class="seg" id="ownUnit" role="group" aria-label="Choose scale">
           <button data-unit="n" class="on">Projects</button>
@@ -52,38 +46,28 @@
         </div>
       </div>
       <div class="chart-box tall" id="ownership"></div>
-      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), Operator/Applicant field classified by name; resubmitted duplicates merged. Assumptions: "trust" is split by what the trust is (NHS trusts → NHS; academy trusts → education; investment and family trusts → private; development trusts → community); commercially-owned firms with community-sounding names (e.g. Community Windpower Ltd, Solar Options for Schools Ltd) are counted as private. The applicant may be an agent for another owner, and ownership can change after consent — REPD's dedicated community-scheme field is unpopulated, so name-based classification is the only route.</div>
+      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), Operator/Applicant field classified by name; resubmitted duplicates merged. Assumptions: "trust" is split by what the trust is (NHS trusts → NHS; academy trusts → education; investment and family trusts → private; development trusts → community); commercially owned firms with community-sounding names (e.g. Community Windpower Ltd, Solar Options for Schools Ltd) are counted as private. The applicant may be an agent for another owner, and ownership can change after consent. REPD's dedicated community-scheme field is unpopulated, so classification by name is the only route.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">The divergence</div>
-    <h2>The two approval stories</h2>
-    <p class="dek">Overall approval rates have drifted up to ~90%. That headline sits above onshore wind, whose approval rate fell through the early 2010s and then recovered later in the decade.</p>
+    <h2>Approval rate over time</h2>
+    <p class="note" id="onshoreNote"></p>
     <div class="card">
-      <h3>Approval rate over time: all technologies vs onshore wind</h3>
+      <h3>Approval rate by year of decision: all technologies and onshore wind</h3>
+      <p class="sub">First-instance decisions by the planning authority, by year of decision.</p>
       <div class="chart-box" id="approvalTrend"></div>
-      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), decided applications by year of decision.</div>
-    </div>
-    <div class="callout">
-      <span class="tag">Onshore wind</span>
-      <p>Onshore wind approval fell from ~64% in 2008 to <strong>40% by 2014</strong>, around the run-up to the 2015 English restrictions, and has since climbed back above 80%.</p>
+      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>). A record with a permission-granted date counts as a grant in that year and one with a permission-refused date as a refusal, whatever happened to it afterwards (appeals and resubmissions are later events). This differs from the outcome-based approval rate used elsewhere, which classes each project by its final status.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">Outcomes by technology</div>
-    <h2>Approval rates across the board</h2>
-    <p class="dek">Most technologies clear 90%. Onshore wind is the conspicuous outlier — the only major technology where roughly a third of decided projects are turned down.</p>
+    <h2>Approval rate by technology</h2>
     <div class="card">
       <h3>Approval rate by technology</h3>
-      <p class="sub">Technologies with 100+ projects, decided applications.</p>
+      <p class="sub">Technologies with 100 or more projects; granted as a share of granted plus refused.</p>
       <div class="chart-box tall" id="funnelTech"></div>
-      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), decided applications only.</div>
+      <div class="source">Source: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), decided projects only; resubmitted duplicates merged.</div>
     </div>
   </section>
 
@@ -91,7 +75,7 @@
 
 <footer>
   <div class="wrap">
-    <p style="font-size:.84rem;color:var(--ink-faint)">Renewable Energy Planning Database (REPD), Q1 2026 · DESNZ. The Politics of Power.</p>
+    <p>Renewable Energy Planning Database (REPD), <span class="extract"></span> · DESNZ.</p>
   </div>
 </footer>
 
@@ -116,6 +100,9 @@ const techCols = [
 ];
 document.getElementById("techLegend").innerHTML = techCols.map(t => `<span><i style="background:${t.c}"></i>${t.name}</span>`).join("");
 
+document.getElementById("batGW").textContent =
+  Math.round(AT.series.Battery.mw.reduce((a, v) => a + v, 0) / 1000).toLocaleString("en-GB");
+
 let appsChart = null;
 function renderApps(unit) {
   const isMW = unit === "mw";
@@ -129,7 +116,7 @@ function renderApps(unit) {
         label: t.name,
         data: AT.series[t.k][unit].map(v => isMW ? v / 1000 : v),
         borderColor: t.c, backgroundColor: t.c + "cc",
-        fill: true, stack: "s", tension: .3, pointRadius: 0, pointHoverRadius: 4, borderWidth: 1,
+        fill: true, stack: "s", tension: 0, pointRadius: 0, pointHoverRadius: 4, borderWidth: 1,
       })),
     },
     options: {
@@ -162,6 +149,12 @@ const ownRows = [
   { k: "charity", t: "Charity / non-profit", c: "#b08968" },
   { k: "unknown", t: "Unknown", c: "#cfcbc2" },
 ];
+{ // the figures quoted above the chart, read from the data
+  const totN = Object.values(OWN).reduce((a, o) => a + o.n, 0), c = OWN.community;
+  document.getElementById("ownNote").innerHTML =
+    `Private applicants account for ${(100 * OWN.private.n / totN).toFixed(0)}% of projects. ` +
+    `Community energy accounts for <strong>${fmt.n(c.n)} projects and ${(c.mw / 1000).toFixed(1)} GW</strong> of applications.`;
+}
 let ownChart = null;
 function renderOwn(unit) {
   const isMW = unit === "mw";
@@ -188,7 +181,7 @@ function renderOwn(unit) {
   };
   ownChart = new Chart(mk("ownership"), {
     type: "bar",
-    data: { labels: ownRows.map(r => r.t), datasets: [{ data: vals, backgroundColor: ownRows.map(r => r.c), borderRadius: 4, maxBarThickness: 26 }] },
+    data: { labels: ownRows.map(r => r.t), datasets: [{ data: vals, backgroundColor: ownRows.map(r => r.c), maxBarThickness: 26 }] },
     options: {
       indexAxis: "y",
       layout: { padding: { right: 110 } },
@@ -217,13 +210,20 @@ document.getElementById("ownUnit").addEventListener("click", e => {
 
 // 2. approval trend dual line
 const ov = P1.approvalOverallByYear, on = P1.approvalOnshoreByYear;
+{ // onshore wind: first year, the low point, and the last complete year
+  const full = on.filter(d => d.year < on[on.length - 1].year);
+  const low = full.reduce((a, d) => d.approvalPct < a.approvalPct ? d : a), first = full[0], last = full[full.length - 1];
+  document.getElementById("onshoreNote").innerHTML =
+    `Onshore wind: ${first.approvalPct.toFixed(0)}% of first-instance decisions were approvals in ${first.year}, ` +
+    `<strong>${low.approvalPct.toFixed(0)}% in ${low.year}</strong> (the low) and ${last.approvalPct.toFixed(0)}% in ${last.year}.`;
+}
 new Chart(mk("approvalTrend"), {
   type: "line",
   data: {
     labels: ov.map(d => d.year),
     datasets: [
-      { label: "All technologies", data: ov.map(d => d.approvalPct), borderColor: C.green, backgroundColor: C.green, borderWidth: 3, tension: .3, pointRadius: 0, pointHoverRadius: 4 },
-      { label: "Onshore wind", data: on.map(d => d.approvalPct), borderColor: C.tech.OnshoreWind, backgroundColor: C.tech.OnshoreWind, borderWidth: 3, borderDash: [5, 4], tension: .3, pointRadius: 0, pointHoverRadius: 4 },
+      { label: "All technologies", data: ov.map(d => d.approvalPct), borderColor: C.green, backgroundColor: C.green, borderWidth: 2, tension: 0, pointRadius: 0, pointHoverRadius: 4 },
+      { label: "Onshore wind", data: on.map(d => d.approvalPct), borderColor: C.tech.OnshoreWind, backgroundColor: C.tech.OnshoreWind, borderWidth: 2, borderDash: [5, 4], tension: 0, pointRadius: 0, pointHoverRadius: 4 },
     ],
   },
   options: {
@@ -238,7 +238,7 @@ const ft = P1.funnelTech.filter(d => d.n >= 100).sort((a, b) => a.approvalRatePc
 const techColour = name => C.tech[name] || (name.includes("Wind Onshore") ? C.tech.OnshoreWind : C.greenL);
 new Chart(mk("funnelTech"), {
   type: "bar",
-  data: { labels: ft.map(d => d.tech), datasets: [{ data: ft.map(d => d.approvalRatePct), backgroundColor: ft.map(d => d.tech === "Wind Onshore" ? C.refuse : C.greenL), borderRadius: 4, maxBarThickness: 26 }] },
+  data: { labels: ft.map(d => d.tech), datasets: [{ data: ft.map(d => d.approvalRatePct), backgroundColor: ft.map(d => d.tech === "Wind Onshore" ? C.refuse : C.greenL), maxBarThickness: 26 }] },
   options: {
     indexAxis: "y",
     plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${fmt.pct(c.parsed.x)}  ·  ${fmt.n(ft[c.dataIndex].n)} projects` } } },
