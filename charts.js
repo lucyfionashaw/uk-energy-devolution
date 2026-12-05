@@ -5,8 +5,8 @@
   const SANS = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
 
   window.C = {
-    ink: "#33302e", inkSoft: "#5c5550", inkFaint: "#807973",
-    line: "#ccc1b7", grid: "rgba(51,48,46,.14)", paper: "#fff1e5",
+    ink: "#1f2328", inkSoft: "#4b525a", inkFaint: "#6f767e",
+    line: "#c3c8cd", grid: "rgba(31,35,40,.13)", paper: "#f2f3f4",
     // "green" names kept for the page scripts; values are the teal ramp set in styles.css
     green: v("--green") || "#0d7680", greenL: v("--green-l") || "#5fa3a8",
     greenD: v("--green-d") || "#074f55",
@@ -48,7 +48,7 @@
     Chart.defaults.plugins.legend.labels.boxHeight = 8;
     Chart.defaults.plugins.legend.labels.padding = 14;
     Chart.defaults.plugins.legend.labels.color = C.inkSoft;
-    Chart.defaults.plugins.tooltip.backgroundColor = "#fffaf5";
+    Chart.defaults.plugins.tooltip.backgroundColor = "#ffffff";
     Chart.defaults.plugins.tooltip.titleColor = C.ink;
     Chart.defaults.plugins.tooltip.bodyColor = C.inkSoft;
     Chart.defaults.plugins.tooltip.borderColor = C.ink;

@@ -1,18 +1,18 @@
 /* ============================================================
    The Politics of Power — UK energy devolution dashboard
-   Broadsheet style: serif headlines, paper background, thin rules,
+   Broadsheet style: serif headlines, light grey background, thin rules,
    charts set directly on the page. No web fonts.
    ============================================================ */
 
 :root {
-  --bg:        #fff1e5;   /* paper */
-  --bg-alt:    #f2dfce;
-  --card:      #fff7ef;
-  --ink:       #33302e;
-  --ink-soft:  #5c5550;
-  --ink-faint: #807973;
-  --line:      #ccc1b7;
-  --line-soft: #e0d3c6;
+  --bg:        #f2f3f4;   /* paper */
+  --bg-alt:    #e4e6e8;
+  --card:      #ffffff;
+  --ink:       #1f2328;
+  --ink-soft:  #4b525a;
+  --ink-faint: #6f767e;
+  --line:      #c3c8cd;
+  --line-soft: #dcdfe2;
   --link:      #0d7680;
 
   /* Chart semantics. The "green" names are kept because charts.js and the page
