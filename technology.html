@@ -194,7 +194,7 @@ function renderOwn(unit) {
       },
       scales: {
         x: axis({ min: 0, title: { display: true, text: isMW ? "capacity applied for (GW)" : "projects" } }),
-        y: axis({ grid: { display: false } }),
+        y: axis({ grid: { display: false }, ticks: { callback: wrapTick } }),
       },
     },
     plugins: [ownLabels],
@@ -242,7 +242,7 @@ new Chart(mk("funnelTech"), {
   options: {
     indexAxis: "y",
     plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${fmt.pct(c.parsed.x)}  ·  ${fmt.n(ft[c.dataIndex].n)} projects` } } },
-    scales: { x: axis({ min: 0, max: 100, ticks: { callback: v => v + "%" } }), y: axis({ grid: { display: false }, ticks: { font: { size: 11 } } }) },
+    scales: { x: axis({ min: 0, max: 100, ticks: { callback: v => v + "%" } }), y: axis({ grid: { display: false }, ticks: { font: { size: 11 }, callback: wrapTick } }) },
   },
 });
 </script>
