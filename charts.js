@@ -63,6 +63,20 @@
     Chart.defaults.animation.duration = 300;
   }
 
+  // Category labels on horizontal bar charts: on a narrow screen, break long labels over
+  // several lines so the axis does not clip them. Use as ticks: { callback: wrapTick }.
+  window.wrapTick = function (value) {
+    const l = this.getLabelForValue(value);
+    if (window.innerWidth > 600 || typeof l !== "string" || l.length <= 13) return l;
+    const lines = []; let cur = "";
+    l.split(" ").forEach(w => {
+      if (cur && (cur + " " + w).length > 13) { lines.push(cur); cur = w; }
+      else cur = cur ? cur + " " + w : w;
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  };
+
   // grid/axis styling shortcut
   window.axis = (opts = {}) => ({
     grid: { color: C.grid, drawTicks: false },

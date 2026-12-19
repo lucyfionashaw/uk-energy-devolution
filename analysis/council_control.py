@@ -69,6 +69,14 @@ for _fname, _cols in _FILES:
             party = _SEAT.get(best, "Other/Ind")
         ctrl[norm(r["authority"])][int(r["year"])] = party
 
+# Corrections to rows the source file has wrong. Each needs a citation.
+#   Warwickshire 2025: the file still shows the pre-election Conservative council (0 Reform
+#   seats). Reform has run it as a minority administration since the AGM of 16 May 2025:
+#   https://www.warwickshire.gov.uk/news/article/6331/warwickshire-county-council-annual-general-meeting-may-2025
+_CORRECTIONS = {("warwickshire", 2025): "Reform"}
+for (_c, _y), _p in _CORRECTIONS.items():
+    ctrl[_c][_y] = _p
+
 def take_office(year):
     """First Thursday of May + 4 days: when a newly elected council takes office."""
     may1 = datetime.date(year, 5, 1)
