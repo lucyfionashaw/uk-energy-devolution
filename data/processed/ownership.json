@@ -1,34 +1,34 @@
 {
  "categories": {
   "private": {
-   "n": 12840,
-   "mw": 378574,
-   "granted": 9387,
-   "grantedMW": 241743,
-   "op": 3015,
-   "opMW": 58842,
+   "n": 13099,
+   "mw": 386104,
+   "granted": 9686,
+   "grantedMW": 250831,
+   "op": 3041,
+   "opMW": 59898,
    "topTech": [
     [
      "Solar Photovoltaics",
-     6345
-    ],
-    [
-     "Wind Onshore",
-     2438
+     6493
     ],
     [
      "Battery",
-     2438
+     2516
+    ],
+    [
+     "Wind Onshore",
+     2466
     ]
    ],
    "topOperators": [
     [
      "Private Developer",
-     410
+     419
     ],
     [
      "AMP Clean Energy",
-     326
+     362
     ],
     [
      "Lightsource Renewable Energy",
@@ -40,7 +40,7 @@
     ],
     [
      "Sainsburys Supermarkets Limited",
-     91
+     92
     ],
     [
      "Scottish and Southern Energy (SSE)",
@@ -59,30 +59,30 @@
      59
     ],
     [
-     "AMP Energy Services Limited",
+     "EDF Energy Renewables",
      58
     ]
    ]
   },
   "public-council": {
-   "n": 336,
-   "mw": 1459,
-   "granted": 282,
-   "grantedMW": 1163,
+   "n": 344,
+   "mw": 1455,
+   "granted": 291,
+   "grantedMW": 1190,
    "op": 48,
    "opMW": 185,
    "topTech": [
     [
      "Solar Photovoltaics",
-     287
+     293
     ],
     [
      "Battery",
-     26
+     27
     ],
     [
      "Wind Onshore",
-     6
+     7
     ]
    ],
    "topOperators": [
@@ -95,15 +95,11 @@
      5
     ],
     [
+     "West Sussex County Council",
+     4
+    ],
+    [
      "Northumberland County Council",
-     4
-    ],
-    [
-     "North Ayrshire Council",
-     4
-    ],
-    [
-     "Stirling Council",
      4
     ],
     [
@@ -115,6 +111,10 @@
      4
     ],
     [
+     "Stirling Council",
+     4
+    ],
+    [
      "Newcastle City Council",
      4
     ],
@@ -123,22 +123,22 @@
      4
     ],
     [
-     "Surrey County Council",
-     3
+     "Salford City Council",
+     4
     ]
    ]
   },
   "public-nhs": {
-   "n": 146,
-   "mw": 58,
-   "granted": 116,
-   "grantedMW": 47,
-   "op": 8,
+   "n": 150,
+   "mw": 59,
+   "granted": 126,
+   "grantedMW": 50,
+   "op": 12,
    "opMW": 11,
    "topTech": [
     [
      "Solar Photovoltaics",
-     133
+     138
     ],
     [
      "Battery",
@@ -187,26 +187,26 @@
      2
     ],
     [
-     "York Teaching Hospital Facilities Management Llp",
+     "NHS Lanarkshire",
      2
     ]
    ]
   },
   "public-education": {
-   "n": 221,
-   "mw": 145,
-   "granted": 199,
-   "grantedMW": 121,
+   "n": 237,
+   "mw": 150,
+   "granted": 205,
+   "grantedMW": 122,
    "op": 12,
    "opMW": 21,
    "topTech": [
     [
      "Solar Photovoltaics",
-     194
+     207
     ],
     [
      "Battery",
-     13
+     16
     ],
     [
      "Wind Onshore",
@@ -216,6 +216,10 @@
    "topOperators": [
     [
      "Newcastle University",
+     6
+    ],
+    [
+     "Cardiff Metropolitan University",
      6
     ],
     [
@@ -249,28 +253,24 @@
     [
      "Cambridge Meridian Academies Trust",
      3
-    ],
-    [
-     "University of York",
-     3
     ]
    ]
   },
   "public-other": {
-   "n": 104,
-   "mw": 117,
-   "granted": 81,
-   "grantedMW": 67,
-   "op": 19,
-   "opMW": 21,
+   "n": 113,
+   "mw": 121,
+   "granted": 88,
+   "grantedMW": 74,
+   "op": 22,
+   "opMW": 24,
    "topTech": [
     [
      "Solar Photovoltaics",
-     82
+     88
     ],
     [
      "Battery",
-     7
+     10
     ],
     [
      "Anaerobic Digestion",
@@ -280,7 +280,7 @@
    "topOperators": [
     [
      "Scottish Water",
-     35
+     39
     ],
     [
      "Scottish Water Horizons",
@@ -299,10 +299,6 @@
      5
     ],
     [
-     "Scottish Enterprise/SSE",
-     3
-    ],
-    [
      "Clean Power Properties & Network Rail Infrastructure Ltd",
      3
     ],
@@ -311,26 +307,30 @@
      3
     ],
     [
-     "Ministry of Defence",
-     2
+     "Network Rail",
+     3
     ],
     [
-     "Environment Agency",
+     "Scottish Enterprise/SSE",
+     3
+    ],
+    [
+     "Scottish Police Authority",
      2
     ]
    ]
   },
   "community": {
-   "n": 74,
-   "mw": 326,
-   "granted": 50,
+   "n": 75,
+   "mw": 327,
+   "granted": 53,
    "grantedMW": 156,
    "op": 19,
    "opMW": 91,
    "topTech": [
     [
      "Solar Photovoltaics",
-     50
+     51
     ],
     [
      "Wind Onshore",
@@ -371,15 +371,15 @@
      2
     ],
     [
+     "Edinburgh Community Solar Coop",
+     2
+    ],
+    [
      "Burenside Community Energy Limited",
      2
     ],
     [
      "Ouse Valley Energy Services Company CIC",
-     2
-    ],
-    [
-     "Bath & West Community Energy",
      2
     ]
    ]
@@ -423,6 +423,10 @@
      2
     ],
     [
+     "Kings Church",
+     1
+    ],
+    [
      "First Wessex Housing Association",
      1
     ],
@@ -441,18 +445,14 @@
     [
      "Hyde Housing Association",
      1
-    ],
-    [
-     "Church & Dwight",
-     1
     ]
    ]
   },
   "unknown": {
-   "n": 78,
-   "mw": 776,
-   "granted": 51,
-   "grantedMW": 390,
+   "n": 80,
+   "mw": 2277,
+   "granted": 56,
+   "grantedMW": 1899,
    "op": 22,
    "opMW": 138,
    "topTech": [
@@ -462,7 +462,7 @@
     ],
     [
      "Solar Photovoltaics",
-     27
+     28
     ],
     [
      "Landfill Gas",
@@ -472,7 +472,7 @@
    "topOperators": [
     [
      "Unknown",
-     78
+     80
     ]
    ]
   }

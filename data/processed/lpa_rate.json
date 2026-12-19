@@ -6,16 +6,16 @@
   "Solar Photovoltaics",
   "Battery"
  ],
- "nLPAs": 382,
+ "nLPAs": 384,
  "median": 2.0,
  "mean": 4.76,
  "p90": 13.0,
- "max": 57,
- "pctZero": 28.0,
+ "max": 58,
+ "pctZero": 27.9,
  "yrsPerAppMedian": 3.0,
  "medianDeduped": 2.0,
- "records": 1820,
- "recordsDeduped": 1643,
+ "records": 1829,
+ "recordsDeduped": 1648,
  "dist": [
   {
    "band": "0",
@@ -23,15 +23,15 @@
   },
   {
    "band": "1",
-   "lpas": 56
+   "lpas": 59
   },
   {
    "band": "2",
-   "lpas": 39
+   "lpas": 37
   },
   {
    "band": "3–5",
-   "lpas": 63
+   "lpas": 64
   },
   {
    "band": "6–10",
@@ -50,35 +50,35 @@
   {
    "mw": 1,
    "median": 4.0,
-   "mean": 6.67,
-   "pctZero": 17.3,
+   "mean": 6.66,
+   "pctZero": 17.4,
    "yrsPerAppMedian": 1.5
   },
   {
    "mw": 5,
    "median": 3.0,
    "mean": 5.26,
-   "pctZero": 25.4,
+   "pctZero": 25.3,
    "yrsPerAppMedian": 2.0
   },
   {
    "mw": 10,
    "median": 2.0,
    "mean": 4.76,
-   "pctZero": 28.0,
+   "pctZero": 27.9,
    "yrsPerAppMedian": 3.0
   },
   {
    "mw": 20,
    "median": 2.0,
    "mean": 4.04,
-   "pctZero": 30.6,
+   "pctZero": 30.5,
    "yrsPerAppMedian": 3.0
   },
   {
    "mw": 50,
    "median": 0.0,
-   "mean": 1.28,
+   "mean": 1.29,
    "pctZero": 56.0,
    "yrsPerAppMedian": null
   }
@@ -95,7 +95,7 @@
    "year": 2016,
    "median": 0.0,
    "mean": 0.07,
-   "pctZero": 92.9,
+   "pctZero": 93.0,
    "total": 27
   },
   {
@@ -109,35 +109,35 @@
    "year": 2018,
    "median": 0.0,
    "mean": 0.12,
-   "pctZero": 90.6,
-   "total": 44
+   "pctZero": 90.4,
+   "total": 46
   },
   {
    "year": 2019,
    "median": 0.0,
    "mean": 0.21,
-   "pctZero": 86.6,
+   "pctZero": 86.7,
    "total": 79
   },
   {
    "year": 2020,
    "median": 0.0,
    "mean": 0.3,
-   "pctZero": 78.8,
+   "pctZero": 78.9,
    "total": 114
   },
   {
    "year": 2021,
    "median": 0.0,
-   "mean": 0.69,
-   "pctZero": 67.0,
+   "mean": 0.68,
+   "pctZero": 66.9,
    "total": 263
   },
   {
    "year": 2022,
    "median": 0.0,
    "mean": 0.81,
-   "pctZero": 64.7,
+   "pctZero": 64.6,
    "total": 311
   },
   {
@@ -145,31 +145,31 @@
    "median": 0.0,
    "mean": 0.93,
    "pctZero": 60.7,
-   "total": 354
+   "total": 356
   },
   {
    "year": 2024,
    "median": 0.0,
    "mean": 0.94,
-   "pctZero": 55.0,
-   "total": 359
+   "pctZero": 55.2,
+   "total": 362
   },
   {
    "year": 2025,
    "median": 0.0,
-   "mean": 1.09,
+   "mean": 1.1,
    "pctZero": 55.2,
-   "total": 419
+   "total": 423
   }
  ],
  "top": [
   {
    "lpa": "North Yorkshire",
-   "n": 57
+   "n": 58
   },
   {
    "lpa": "Wiltshire",
-   "n": 35
+   "n": 36
   },
   {
    "lpa": "Aberdeenshire",
@@ -180,24 +180,24 @@
    "n": 29
   },
   {
+   "lpa": "Highland",
+   "n": 27
+  },
+  {
    "lpa": "County Durham",
    "n": 27
   },
   {
-   "lpa": "Highland",
-   "n": 26
+   "lpa": "East Riding of Yorkshire",
+   "n": 25
   },
   {
-   "lpa": "East Riding of Yorkshire",
-   "n": 26
+   "lpa": "Perth and Kinross",
+   "n": 24
   },
   {
    "lpa": "Somerset",
    "n": 24
-  },
-  {
-   "lpa": "Perth and Kinross",
-   "n": 23
   },
   {
    "lpa": "Central Bedfordshire",

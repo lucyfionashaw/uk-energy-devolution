@@ -16,7 +16,7 @@
   document.body.insertAdjacentHTML("afterbegin", `
     <nav class="nav">
       <div class="nav-inner">
-        <a class="nav-brand" href="index.html"><span class="spark">●</span> The Politics of Power</a>
+        <a class="nav-brand" href="index.html">The Politics of Power</a>
         <button class="nav-toggle" aria-label="Menu">Menu</button>
         <div class="nav-links">${links}</div>
       </div>

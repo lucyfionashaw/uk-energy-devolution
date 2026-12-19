@@ -8,25 +8,22 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
 <header class="hero">
   <div class="wrap">
-    <div class="kicker">Does party matter?</div>
     <h1>Does the council's party change what gets built?</h1>
-    <p class="lede">Every local project is decided by a council, and councils have a political colour. Crediting each decision to the party that controlled the council <em>on the day it was made</em>, here is who approves what — by capacity, per unit of land, and how fast.</p>
+    <p class="standfirst">Each locally decided project is credited to the party that controlled the council on the day the decision was made.</p>
+    <p class="byline">Data: REPD, <span class="extract"></span>, joined to UK council control 1973–2026.</p>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section>
-    <div class="section-num">Capacity &amp; speed</div>
-    <h2>Who approves the most, and how fast</h2>
-    <p class="dek">The Conservatives have approved the most capacity outright — they run the most councils and the most land. Labour-run councils are the fastest of the major parties to reach a decision.</p>
+  <section class="first">
+    <h2>Capacity approved and time to decide</h2>
     <div class="grid-2">
       <div class="card">
         <h3>Capacity approved, by party in control</h3>
-        <p class="sub">Gigawatts granted, credited to whoever controlled the council on the decision date.</p>
+        <p class="sub">Gigawatts granted, credited to the party controlling the council on the decision date.</p>
         <div class="chart-box short" id="mwByParty"></div>
       </div>
       <div class="card">
@@ -35,50 +32,41 @@
         <div class="chart-box short" id="timeByParty"></div>
       </div>
     </div>
+    <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>); <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control at the decision date. GB locally decided applications with a recorded outcome; resubmitted duplicates merged.</div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">Per unit of land</div>
     <h2>Approval per km² of land controlled</h2>
-    <p class="dek">Raw capacity favours whoever governs the most countryside. Normalising by the land each party actually controlled — MW approved per km² — reorders it: the denser, more urban Labour and Lib Dem councils approve the most for the land they have, while the land-rich Conservative, SNP and independent-led shires approve the least per acre. (Green and Reform are left off here — too few decisions, and too recently in control, to give a stable rate.)</p>
+    <p class="note">Capacity approved divided by the land each party's councils controlled over the period. <span id="landExcl"></span></p>
     <div class="card">
       <h3>Capacity approved per km² of land controlled</h3>
-      <p class="sub">2010–2025, lower-tier councils. MW approved per km² of controlled land over the period.</p>
+      <p class="sub"><span class="landWin"></span>, lower-tier councils. MW approved per km² of controlled land over the period.</p>
       <div class="chart-box short" id="landYr"></div>
-      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control, and <a href="https://geoportal.statistics.gov.uk/" target="_blank" rel="noopener">ONS Standard Area Measurements</a> land areas. Approvals credited to the party controlling the deciding council on the decision date, normalised by the land that party controlled, 2010–2025. GB lower-tier councils only. <strong>Excludes Green, Reform and Plaid</strong> (fewer than 100 decisions each — too few for a stable per-km² rate), and Northern Ireland.</div>
+      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control, and <a href="https://geoportal.statistics.gov.uk/" target="_blank" rel="noopener">ONS Standard Area Measurements</a> land areas. Approvals credited to the party controlling the deciding council on the decision date, normalised by the land that party controlled. GB lower-tier councils only; Northern Ireland excluded.</div>
     </div>
     <div class="card">
-      <h3>The same story as a scatter: land vs capacity</h3>
-      <p class="sub">Each major party plotted by the land its councils governed (2010–2025) against the capacity they approved. The dashed line is the average — points <em>above</em> it approve more per acre, points <em>below</em> less. The <strong>diamond</strong> is Scotland's <em>national</em> route: the onshore wind + solar consented by Scottish Ministers, not councils — which dwarfs what SNP-run councils decide.</p>
+      <h3>Land governed against capacity approved</h3>
+      <p class="sub">Each party by the land its councils governed and the capacity they approved, <span class="landWin"></span>. The dashed line is the average density. The diamond is onshore wind and solar consented by Scottish Ministers rather than by councils.</p>
       <div class="chart-box" id="landScatter"></div>
-      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> and <a href="https://geoportal.statistics.gov.uk/" target="_blank" rel="noopener">ONS Standard Area Measurements</a>. Same basis as the bar above. Green, Reform and Plaid omitted (fewer than 100 decisions each); Northern Ireland excluded.</div>
+      <div class="source">Sources: as above. Same basis as the bar chart.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">Approval rate</div>
-    <h2>The rate they say yes</h2>
-    <p class="dek">Approval rates are high under every party — roughly 81% to 93% of decided projects. Labour-run councils approve at a slightly higher rate than Conservative ones; independent-led councils are the lowest.</p>
+    <h2>Approval rate by party</h2>
     <div class="card">
-      <h3>Approval rate by controlling party — all technologies</h3>
-      <p class="sub">Locally-decided projects, by the party in control at the decision date.</p>
+      <h3>Approval rate by controlling party, all technologies</h3>
+      <p class="sub">Locally decided projects, by the party in control at the decision date. Parties with fewer than 80 decisions are not shown.</p>
       <div class="chart-box" id="byParty"></div>
-      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), joined to <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control at the decision date. GB locally-decided applications with a recorded outcome; resubmitted duplicates merged.</div>
+      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), joined to <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control at the decision date. GB locally decided applications with a recorded outcome; resubmitted duplicates merged.</div>
     </div>
   </section>
 
-  <hr class="divider">
-
   <section>
-    <div class="section-num">Approvals by year</div>
-    <h2>Who actually approved it, year by year</h2>
+    <h2>Approvals by year and party</h2>
     <div class="card">
       <h3>Renewable capacity approved by year and local political party</h3>
-      <p class="sub">Local grants coloured by the party controlling the council; the dark band is everything consented nationally rather than by a council.</p>
+      <p class="sub">Local grants by the party controlling the council; the dark band is everything consented nationally rather than by a council.</p>
       <div class="toolbar">
         <div class="legend" id="apprLegend"></div>
         <div class="seg" id="apprUnit" role="group" aria-label="Choose scale">
@@ -87,7 +75,7 @@
         </div>
       </div>
       <div class="chart-box tall" id="apprYear"></div>
-      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, Q1 2026), joined to <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control at the grant date. Approving council party is the party in control of the administration on the decision date, from Open Council Data UK’s control column (grants before the May handover of power go to the outgoing administration). Councils under no overall control are credited to the largest party, treated as a minority administration; older records marked simply "NOC", with no largest party named, are grouped with independent-led councils. Coalitions are credited to the lead party. "Other council parties" groups Plaid, Green, Reform and independent-led councils. The dark band is everything consented nationally rather than by a council. Northern Ireland is not included. Resubmitted duplicates merged.</div>
+      <div class="source">Sources: <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-monthly-extract" target="_blank" rel="noopener">Renewable Energy Planning Database</a> (DESNZ, <span class="extract"></span>), joined to <a href="http://opencouncildata.co.uk/" target="_blank" rel="noopener">Open Council Data UK</a> council control at the grant date. The approving party is the party in control of the administration on the decision date (grants before the May handover go to the outgoing administration). Councils under no overall control are credited to the largest party, treated as a minority administration; older records marked only "NOC" are grouped with independent-led councils. Coalitions are credited to the lead party. "Other council parties" groups Plaid, Green, Reform and independent-led councils. Northern Ireland is not included. Resubmitted duplicates merged.</div>
     </div>
   </section>
 
@@ -95,7 +83,7 @@
 
 <footer>
   <div class="wrap">
-    <p style="font-size:.84rem;color:var(--ink-faint)">REPD Q1 2026 joined to UK council control (1973–2026), matched at the decision date. The Politics of Power.</p>
+    <p>REPD <span class="extract"></span> joined to UK council control (1973–2026), matched at the decision date.</p>
   </div>
 </footer>
 
@@ -111,13 +99,16 @@ const mk = (id) => { const b = document.getElementById(id); const c = document.c
 const pc = p => C.party[p] || C.party["Other/Ind"];
 const PRETTY = { LibDem: "Lib Dem", "Other/Ind": "Other / Ind" };
 const lab = p => PRETTY[p] || p;
+const WIN = (P.landWindow || "").replace("-", "–");            // e.g. 2010–2025
+document.querySelectorAll(".landWin").forEach(e => { e.textContent = WIN; });
+const MIN_GRANTS_LAND = 100;                                   // below this a per-km² rate is unstable
 
 // 1. capacity approved, credited at the decision date
 const mwRows = GB.map(p => ({ p, cap: (T[p] || {}).approvedMW, n: (T[p] || {}).granted }))
   .filter(r => r.cap != null).sort((a, b) => b.cap - a.cap);
 new Chart(mk("mwByParty"), {
   type: "bar",
-  data: { labels: mwRows.map(r => lab(r.p)), datasets: [{ data: mwRows.map(r => +(r.cap / 1000).toFixed(1)), backgroundColor: mwRows.map(r => pc(r.p)), borderRadius: 5, maxBarThickness: 46 }] },
+  data: { labels: mwRows.map(r => lab(r.p)), datasets: [{ data: mwRows.map(r => +(r.cap / 1000).toFixed(1)), backgroundColor: mwRows.map(r => pc(r.p)), maxBarThickness: 46 }] },
   options: {
     plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => { const r = mwRows[c.dataIndex]; return `${(r.cap / 1000).toFixed(1)} GW approved · ${fmt.n(r.n)} grants`; } } } },
     scales: { y: axis({ min: 0, title: { display: true, text: "GW approved" }, ticks: { callback: v => v + " GW" } }), x: axis({ grid: { display: false } }) },
@@ -129,24 +120,30 @@ const timeRows = GB.map(p => ({ p, m: (T[p] || {}).medMonthsToDecision, n: (T[p]
   .filter(r => r.m != null).sort((a, b) => b.m - a.m);
 new Chart(mk("timeByParty"), {
   type: "bar",
-  data: { labels: timeRows.map(r => lab(r.p)), datasets: [{ data: timeRows.map(r => r.m), backgroundColor: timeRows.map(r => pc(r.p)), borderRadius: 5, maxBarThickness: 46 }] },
+  data: { labels: timeRows.map(r => lab(r.p)), datasets: [{ data: timeRows.map(r => r.m), backgroundColor: timeRows.map(r => pc(r.p)), maxBarThickness: 46 }] },
   options: {
     plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => { const r = timeRows[c.dataIndex]; return `${r.m} months (median) · ${fmt.n(r.n)} timed`; } } } },
     scales: { y: axis({ min: 0, title: { display: true, text: "median months to decide" } }), x: axis({ grid: { display: false } }) },
   },
 });
 
-// 3. land density — MW approved per km² of controlled land, 2010-2025, credited at the decision date
+// 3. land density — MW approved per km² of controlled land over the land window, credited at the decision date
 // exclude parties with too few grants to give a stable per-km² rate (Green, Reform, Plaid)
-const landYr = GB.map(p => ({ p, ...(T[p] || {}) })).filter(r => r.mwPerKm2PerYr != null && (r.granted || 0) >= 100)
+const landYr = GB.map(p => ({ p, ...(T[p] || {}) })).filter(r => r.mwPerKm2PerYr != null && (r.granted || 0) >= MIN_GRANTS_LAND)
   .map(r => ({ ...r, dens: r.landApprovedMW / r.avgLandKm2 }))   // whole-window rate, not per-year
   .sort((a, b) => b.dens - a.dens);
+{ // say which parties the threshold leaves out, from the data rather than by hand
+  const left = GB.filter(p => T[p] && T[p].mwPerKm2PerYr != null && (T[p].granted || 0) < MIN_GRANTS_LAND).map(lab);
+  document.getElementById("landExcl").textContent = left.length
+    ? `${left.join(", ").replace(/, ([^,]*)$/, " and $1")} ${left.length > 1 ? "are" : "is"} omitted: fewer than ${MIN_GRANTS_LAND} grants each, too few for a stable rate.`
+    : "";
+}
 new Chart(mk("landYr"), {
   type: "bar",
-  data: { labels: landYr.map(r => lab(r.p)), datasets: [{ data: landYr.map(r => +r.dens.toFixed(2)), backgroundColor: landYr.map(r => pc(r.p)), borderRadius: 5, maxBarThickness: 46 }] },
+  data: { labels: landYr.map(r => lab(r.p)), datasets: [{ data: landYr.map(r => +r.dens.toFixed(2)), backgroundColor: landYr.map(r => pc(r.p)), maxBarThickness: 46 }] },
   options: {
-    plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => { const r = landYr[c.dataIndex]; return [`${r.dens.toFixed(2)} MW per km², 2010–2025`, `${fmt.n(r.landApprovedMW)} MW approved · ${fmt.n(r.avgLandKm2)} km² avg controlled`]; } } } },
-    scales: { y: axis({ min: 0, title: { display: true, text: "MW per km², 2010–2025" } }), x: axis({ grid: { display: false } }) },
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => { const r = landYr[c.dataIndex]; return [`${r.dens.toFixed(2)} MW per km², ${WIN}`, `${fmt.n(r.landApprovedMW)} MW approved · ${fmt.n(r.avgLandKm2)} km² avg controlled`]; } } } },
+    scales: { y: axis({ min: 0, title: { display: true, text: `MW per km², ${WIN}` } }), x: axis({ grid: { display: false } }) },
   },
 });
 
@@ -190,15 +187,15 @@ const scatDecor = {
 new Chart(mk("landScatter"), {
   type: "scatter",
   data: { datasets: [
-    { data: scatPts.map(d => ({ x: d.x, y: d.y })), backgroundColor: scatPts.map(d => pc(d.p)), pointRadius: 9, pointHoverRadius: 12, borderColor: "#fff", borderWidth: 1.5 },
-    { data: natPt ? [natPt] : [], backgroundColor: "#0b4f6c", pointStyle: "rectRot", pointRadius: 11, pointHoverRadius: 14, borderColor: "#fff", borderWidth: 1.5 },
+    { data: scatPts.map(d => ({ x: d.x, y: d.y })), backgroundColor: scatPts.map(d => pc(d.p)), pointRadius: 8, pointHoverRadius: 11, borderColor: C.paper, borderWidth: 1.5 },
+    { data: natPt ? [natPt] : [], backgroundColor: "#0b4f6c", pointStyle: "rectRot", pointRadius: 10, pointHoverRadius: 13, borderColor: C.paper, borderWidth: 1.5 },
   ] },
   options: {
     plugins: {
       legend: { display: false },
       tooltip: { callbacks: { label: c => {
         if (c.datasetIndex === 1) return [NS.label, `${(NS.landApprovedMW / 1000).toFixed(1)} GW approved`, `decided by Scottish Ministers, not councils`, `onshore wind + solar, over ~${fmt.n(NS.avgLandKm2)} km²`];
-        const d = scatPts[c.dataIndex]; return [`${lab(d.p)}`, `${d.y.toFixed(1)} GW approved`, `${fmt.n(Math.round(d.x))} km² avg controlled`, `${(d.y * 1000 / d.x).toFixed(2)} MW per km², 2010–2025 · ${fmt.n(d.n)} grants`]; } } },
+        const d = scatPts[c.dataIndex]; return [`${lab(d.p)}`, `${d.y.toFixed(1)} GW approved`, `${fmt.n(Math.round(d.x))} km² avg controlled`, `${(d.y * 1000 / d.x).toFixed(2)} MW per km², ${WIN} · ${fmt.n(d.n)} grants`]; } } },
     },
     scales: {
       x: axis({ min: 0, max: scatMaxX, title: { display: true, text: "average land controlled (km²)" }, ticks: { callback: v => (v / 1000) + "k" } }),
@@ -212,7 +209,7 @@ new Chart(mk("landScatter"), {
 const all = Object.entries(T).filter(([k, v]) => GB.includes(k) && v.n >= 80).sort((a, b) => b[1].approvalRate - a[1].approvalRate);
 new Chart(mk("byParty"), {
   type: "bar",
-  data: { labels: all.map(([k]) => lab(k)), datasets: [{ data: all.map(([, v]) => v.approvalRate), backgroundColor: all.map(([k]) => pc(k)), borderRadius: 5, maxBarThickness: 46 }] },
+  data: { labels: all.map(([k]) => lab(k)), datasets: [{ data: all.map(([, v]) => v.approvalRate), backgroundColor: all.map(([k]) => pc(k)), maxBarThickness: 46 }] },
   options: {
     plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${fmt.pct(c.parsed.y)}  ·  ${fmt.n(all[c.dataIndex][1].n)} projects` } } },
     scales: { y: axis({ min: 0, max: 100, ticks: { callback: v => v + "%" } }), x: axis({ grid: { display: false } }) },

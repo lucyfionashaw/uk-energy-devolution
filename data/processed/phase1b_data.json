@@ -1,1 +1,203 @@
-{"decTbl":[{"tech":"Wind Offshore","nGrant":78,"medGrant":18.7,"nRefuse":6,"medRefuse":27.2},{"tech":"Wind Onshore","nGrant":1122,"medGrant":14.3,"nRefuse":882,"medRefuse":12.4},{"tech":"EfW Incineration","nGrant":130,"medGrant":8,"nRefuse":44,"medRefuse":15.5},{"tech":"Hydrogen","nGrant":47,"medGrant":6,"nRefuse":0,"medRefuse":null},{"tech":"Small Hydro","nGrant":100,"medGrant":5.9,"nRefuse":7,"medRefuse":10.4},{"tech":"Battery","nGrant":1463,"medGrant":5.8,"nRefuse":265,"medRefuse":7.3},{"tech":"Advanced Conversion Technologies","nGrant":96,"medGrant":5.4,"nRefuse":16,"medRefuse":10.6},{"tech":"Anaerobic Digestion","nGrant":257,"medGrant":5.1,"nRefuse":47,"medRefuse":6.7},{"tech":"Biomass (dedicated)","nGrant":209,"medGrant":3.9,"nRefuse":32,"medRefuse":11.3},{"tech":"Landfill Gas","nGrant":252,"medGrant":3.9,"nRefuse":1,"medRefuse":30.5},{"tech":"Solar Photovoltaics","nGrant":5352,"medGrant":2.3,"nRefuse":710,"medRefuse":4.1}],"decidedUndecided":{"decided":11196,"undecided":3120,"undecByStatus":{"Application Submitted":1673,"Revised":354,"Application Withdrawn":643,"Operational":231,"Abandoned":80,"Planning Permission Expired":31,"Under Construction":38,"Appeal Refused":18,"Decommissioned":15,"No Application Required":14,"Appeal Withdrawn":10,"Awaiting Construction":6,"Application Refused":4,"Appeal Lodged":3}},"pendingBands":{"<4 mo (within statutory)":{"n":308,"cap":2444},"4-12 mo":{"n":501,"cap":44030},"1-2 yrs":{"n":399,"cap":25744},"2-3 yrs":{"n":173,"cap":6699},"3-5 yrs":{"n":214,"cap":7417},"5+ yrs":{"n":92,"cap":2200}},"solarDiag":{"n":5518,"within3":60.8,"within6":79.9,"within12":90.7,"pctZeroToOne":3.3,"byCap":{"<1MW":{"n":3000,"med":1.8},"1-5MW":{"n":876,"med":3},"5-50MW":{"n":1606,"med":5.3},"50MW+":{"n":36,"med":16}}},"solarSample":[{"site":"Michelin Tyres (rooftop)","auth":"Dundee City","cap":0.05,"sub":"05/02/2016","grant":"31/03/2016","m":1.8},{"site":"Bromfield Sand and Gravel","auth":"Shropshire","cap":0.5,"sub":"09/02/2015","grant":"25/06/2015","m":4.5},{"site":"East Langford Farm","auth":"Cornwall","cap":5,"sub":"12/02/2011","grant":"18/04/2011","m":2.1},{"site":"Sycamore Farm","auth":"Folkestone and Hythe","cap":20,"sub":"08/10/2012","grant":"17/01/2013","m":3.3},{"site":"Eveley Farm","auth":"Test Valley","cap":49,"sub":"16/02/2015","grant":"27/07/2015","m":5.3},{"site":"Little Crow Solar Park","auth":"Planning Inspectorate (NSIP)","cap":150,"sub":"04/12/2020","grant":"05/04/2022","m":16},{"site":"Mallard Pass Solar Farm","auth":"Planning Inspectorate (NSIP)","cap":350,"sub":"24/11/2022","grant":"12/07/2024","m":19.6}]}
+{
+  "decTbl": [
+    {
+      "tech": "Wind Offshore",
+      "nGrant": 83,
+      "medGrant": 19.4,
+      "nRefuse": 6,
+      "medRefuse": 27.2
+    },
+    {
+      "tech": "Wind Onshore",
+      "nGrant": 1116,
+      "medGrant": 14.0,
+      "nRefuse": 791,
+      "medRefuse": 12.7
+    },
+    {
+      "tech": "EfW Incineration",
+      "nGrant": 122,
+      "medGrant": 7.8,
+      "nRefuse": 40,
+      "medRefuse": 16.3
+    },
+    {
+      "tech": "Battery",
+      "nGrant": 1600,
+      "medGrant": 6.0,
+      "nRefuse": 267,
+      "medRefuse": 7.3
+    },
+    {
+      "tech": "Hydrogen",
+      "nGrant": 49,
+      "medGrant": 6.0,
+      "nRefuse": 0,
+      "medRefuse": null
+    },
+    {
+      "tech": "Small Hydro",
+      "nGrant": 99,
+      "medGrant": 5.6,
+      "nRefuse": 7,
+      "medRefuse": 10.4
+    },
+    {
+      "tech": "Advanced Conversion Technologies",
+      "nGrant": 84,
+      "medGrant": 5.5,
+      "nRefuse": 15,
+      "medRefuse": 10.6
+    },
+    {
+      "tech": "Anaerobic Digestion",
+      "nGrant": 252,
+      "medGrant": 5.0,
+      "nRefuse": 44,
+      "medRefuse": 8.3
+    },
+    {
+      "tech": "Biomass (dedicated)",
+      "nGrant": 205,
+      "medGrant": 3.9,
+      "nRefuse": 30,
+      "medRefuse": 12.0
+    },
+    {
+      "tech": "Landfill Gas",
+      "nGrant": 251,
+      "medGrant": 3.9,
+      "nRefuse": 1,
+      "medRefuse": 30.5
+    },
+    {
+      "tech": "Solar Photovoltaics",
+      "nGrant": 5774,
+      "medGrant": 2.1,
+      "nRefuse": 605,
+      "medRefuse": 4.9
+    }
+  ],
+  "decidedUndecided": {
+    "decided": 11521,
+    "undecided": 2609,
+    "undecByStatus": {
+      "Application Submitted": 1451,
+      "Application Withdrawn": 683,
+      "Operational": 235,
+      "Abandoned": 78,
+      "Under Construction": 41,
+      "Planning Permission Expired": 29,
+      "Revised": 21,
+      "Appeal Refused": 18,
+      "Decommissioned": 16,
+      "No Application Required": 15,
+      "Appeal Withdrawn": 10,
+      "Awaiting Construction": 5,
+      "Appeal Lodged": 4,
+      "Application Refused": 2,
+      "No Application Made": 1
+    }
+  },
+  "pendingBands": {
+    "<4 mo (within statutory)": {
+      "n": 191,
+      "cap": 6310
+    },
+    "4-12 mo": {
+      "n": 237,
+      "cap": 20434
+    },
+    "1-2 yrs": {
+      "n": 479,
+      "cap": 46607
+    },
+    "2-3 yrs": {
+      "n": 211,
+      "cap": 10352
+    },
+    "3-5 yrs": {
+      "n": 215,
+      "cap": 5485
+    },
+    "5+ yrs": {
+      "n": 106,
+      "cap": 2281
+    }
+  },
+  "solarDiag": {
+    "n": 5946,
+    "within3": 61.9,
+    "within6": 79.9,
+    "within12": 90.3,
+    "pctZeroToOne": 3.3,
+    "byCap": {
+      "<1MW": {
+        "n": 3347,
+        "med": 1.8
+      },
+      "1-5MW": {
+        "n": 898,
+        "med": 3.0
+      },
+      "5-50MW": {
+        "n": 1647,
+        "med": 5.5
+      },
+      "50MW+": {
+        "n": 54,
+        "med": 16.3
+      }
+    }
+  },
+  "solarSample": [
+    {
+      "site": "YHN House, Benton Park Road- Solar Photo",
+      "auth": "Newcastle upon Tyne",
+      "cap": 0.26,
+      "sub": "17/11/2021",
+      "grant": "23/12/2021",
+      "m": 1.2
+    },
+    {
+      "site": "Radley College, Kennington Gate - Solar ",
+      "auth": "Vale of White Horse",
+      "cap": 2.0,
+      "sub": "11/04/2023",
+      "grant": "10/08/2023",
+      "m": 4.0
+    },
+    {
+      "site": "NEWNTON DAIRY FARM",
+      "auth": "Wiltshire",
+      "cap": 7.2,
+      "sub": "12/06/2013",
+      "grant": "10/09/2013",
+      "m": 3.0
+    },
+    {
+      "site": "Pitstock Farm - Solar Photovoltaic Panel",
+      "auth": "Swale",
+      "cap": 41.0,
+      "sub": "24/01/2024",
+      "grant": "03/10/2025",
+      "m": 20.3
+    },
+    {
+      "site": "Tregonning Farm - Solar Farm & Battery S",
+      "auth": "Cornwall",
+      "cap": 68.0,
+      "sub": "04/03/2022",
+      "grant": "05/12/2023",
+      "m": 21.1
+    },
+    {
+      "site": "Tillbridge Solar Farm, Hemswell - Solar ",
+      "auth": "The Planning Inspectorate - National Infrastructure",
+      "cap": 500.0,
+      "sub": "10/04/2024",
+      "grant": "14/10/2025",
+      "m": 18.1
+    }
+  ]
+}
